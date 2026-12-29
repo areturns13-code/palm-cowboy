@@ -1,3 +1,5 @@
+const API_BASE = 'https://palm-cowboy-api.areturns13.workers.dev';
+
 document.getElementById('year').textContent = new Date().getFullYear();
 
 const form = document.getElementById('contact-form');
@@ -14,7 +16,7 @@ if (form && statusEl) {
     };
 
     try {
-      const res = await fetch('/api/inquiries', {
+      const res = await fetch(`${API_BASE}/api/inquiries`, {
         method: 'POST',
         headers: { 'Content-Type': 'application/json' },
         body: JSON.stringify(payload),
