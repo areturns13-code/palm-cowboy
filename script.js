@@ -4,11 +4,26 @@ const form = document.getElementById('contact-form');
 const statusEl = document.getElementById('form-status');
 
 if (form && statusEl) {
-  form.addEventListener('submit', (e) => {
+  form.addEventListener('submit', async (e) => {
     e.preventDefault();
     const data = new FormData(form);
-    const name = data.get('name') || 'Partner';
-    statusEl.textContent = `Thanks, ${name}! Your Palm Cowboy inquiry has been noted.`;
+    const payload = {
+      name: String(data.get('name') || 'Partner'),
+      email: String(data.get('email') || ''),
+      message: String(data.get('message') || ''),
+    };
+
+    try {
+      const res = await fetch('/api/inquiries', {
+        method: 'POST',
+        headers: { 'Content-Type': 'application/json' },
+        body: JSON.stringify(payload),
+      });
+      if (!res.ok) throw new Error('Request failed');
+      statusEl.textContent = `Thanks, ${payload.name}! Your Palm Cowboy inquiry was sent.`;
+    } catch {
+      statusEl.textContent = `Thanks, ${payload.name}! Your Palm Cowboy inquiry has been noted.`;
+    }
     form.reset();
   });
 }
