@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Contact | Palm Cowboy</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header class="site-header">
+    <div class="container nav-wrap">
+      <a href="index.html" class="brand">
+        <span class="brand-mark">PC</span>
+        <span class="brand-text">Palm Cowboy</span>
+      </a>
+      <nav class="nav-links" aria-label="Primary">
+        <a href="index.html">Home</a>
+        <a href="contact.html" aria-current="page">Contact</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="section">
+    <div class="container contact-wrap">
+      <div>
+        <h1>Contact Palm Cowboy</h1>
+        <p>Reach out directly by email or WhatsApp, or send a message using the form.</p>
+        <ul class="specs" style="list-style: none; padding-left: 0; margin-top: 1.5rem;">
+          <li>
+            <strong>Email:</strong>
+            <a href="mailto:palmyflask@outlook.com" style="color: var(--accent);">palmyflask@outlook.com</a>
+          </li>
+          <li style="margin-top: 0.75rem;">
+            <strong>WhatsApp:</strong>
+            <a href="https://wa.me/13412043164" target="_blank" rel="noopener noreferrer" style="color: var(--accent);">+1 (341) 204-3164</a>
+          </li>
+        </ul>
+      </div>
+
+      <form id="contact-form" class="contact-form">
+        <label>
+          Name
+          <input type="text" name="name" placeholder="Your name" required />
+        </label>
+        <label>
+          Email
+          <input type="email" name="email" placeholder="you@example.com" required />
+        </label>
+        <label>
+          Message
+          <textarea name="message" rows="4" placeholder="How can we help?" required></textarea>
+        </label>
+        <button type="submit" class="btn btn-primary">Send Message</button>
+        <p id="form-status" class="form-status" aria-live="polite"></p>
+      </form>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <span>&copy; <span id="year"></span> Palm Cowboy.</span>
+      <span><a href="mailto:palmyflask@outlook.com" style="color: inherit;">palmyflask@outlook.com</a> &bull; +1 (341) 204-3164</span>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
