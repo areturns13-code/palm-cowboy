@@ -1,0 +1,168 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Palm Cowboy | Ford F-Series & Custom Trucks</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header class="site-header">
+    <div class="container nav-wrap">
+      <a href="#top" class="brand">
+        <span class="brand-mark">PC</span>
+        <span class="brand-text">Palm Cowboy</span>
+      </a>
+      <nav class="nav-links" aria-label="Primary">
+        <a href="#lineup">Trucks</a>
+        <a href="#services">Builds &amp; Services</a>
+        <a href="#about">About</a>
+        <a href="#contact" class="btn btn-sm">Get in Touch</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="top">
+    <section class="hero">
+      <div class="container hero-inner">
+        <p class="eyebrow">Cowboy Heritage &bull; Built Ford Tough</p>
+        <h1>Ford F-Series &amp; Custom Trucks Built for Work and the Open Road</h1>
+        <p class="hero-sub">
+          Palm Cowboy brings together Western grit and heavy-duty American iron—specializing in
+          Ford F-150, F-250 &amp; F-350 Super Duty builds, ranch-ready rigs, and custom truck outfitting.
+        </p>
+        <div class="hero-actions">
+          <a href="#lineup" class="btn btn-primary">Explore the Lineup</a>
+          <a href="#contact" class="btn btn-outline">Request a Build</a>
+        </div>
+      </div>
+    </section>
+
+    <section id="lineup" class="section">
+      <div class="container">
+        <div class="section-head">
+          <h2>Featured Trucks</h2>
+          <p>From daily-driver F-150s to heavy-hauling Super Duty rigs and custom off-road builds.</p>
+        </div>
+        <div class="grid-3">
+          <article class="card">
+            <span class="tag">Light-Duty Icon</span>
+            <h3>Ford F-150 &amp; Raptor</h3>
+            <p>
+              EcoBoost and V8 powertrains, leveled stances, all-terrain tires, and bed-rack setups
+              ready for ranch trails or highway miles.
+            </p>
+            <ul class="specs">
+              <li>Custom suspension &amp; leveling kits</li>
+              <li>Bedliners, tonneau covers &amp; toolboxes</li>
+              <li>LED lighting &amp; off-road bumpers</li>
+            </ul>
+          </article>
+
+          <article class="card">
+            <span class="tag">Heavy Hauler</span>
+            <h3>F-250 &amp; F-350 Super Duty</h3>
+            <p>
+              Power Stroke diesel torque built to pull horse trailers, equipment, and fifth-wheel
+              loads without breaking a sweat.
+            </p>
+            <ul class="specs">
+              <li>Gooseneck &amp; fifth-wheel hitches</li>
+              <li>Heavy-duty towing &amp; brake upgrades</li>
+              <li>Ranch-hand grille guards &amp; winches</li>
+            </ul>
+          </article>
+
+          <article class="card">
+            <span class="tag">All Makes Welcome</span>
+            <h3>Custom &amp; Classic Trucks</h3>
+            <p>
+              Beyond the Blue Oval—we outfit, restore, and upfit work trucks, 4x4s, and classic
+              pickups with authentic Western character.
+            </p>
+            <ul class="specs">
+              <li>Lift kits, wheels &amp; tire packages</li>
+              <li>Interior leather &amp; saddle-inspired trim</li>
+              <li>Fleet &amp; ranch outfitting</li>
+            </ul>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section id="services" class="section section-alt">
+      <div class="container">
+        <div class="section-head">
+          <h2>Builds &amp; Services</h2>
+          <p>Everything your truck needs to work harder and look sharper.</p>
+        </div>
+        <div class="grid-2">
+          <div class="service-item">
+            <h3>Ranch &amp; Work Upfitting</h3>
+            <p>Flatbeds, headache racks, auxiliary fuel tanks, and heavy-duty towing packages.</p>
+          </div>
+          <div class="service-item">
+            <h3>Suspension, Wheels &amp; Tires</h3>
+            <p>Leveling kits, 4–6 inch lifts, shocks, and all-terrain or mud-terrain setups.</p>
+          </div>
+          <div class="service-item">
+            <h3>Armor &amp; Lighting</h3>
+            <p>Steel front/rear bumpers, winches, rock sliders, and high-output LED light bars.</p>
+          </div>
+          <div class="service-item">
+            <h3>Truck Sourcing &amp; Sales</h3>
+            <p>Looking for a specific F-Series trim or custom rig? We help source and prep it.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="about" class="section">
+      <div class="container about-box">
+        <div>
+          <h2>The Palm Cowboy Way</h2>
+          <p>
+            Palm Cowboy was built on a simple idea: a great truck should be as dependable as a good
+            horse and as sharp as a Sunday hat. Whether you're hauling across the county or cruising
+            under the palms, we build Ford F-Series and custom trucks that stand out and hold up.
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <section id="contact" class="section section-alt">
+      <div class="container contact-wrap">
+        <div>
+          <h2>Start Your Build</h2>
+          <p>Tell us what truck you drive—or what you're looking for—and we'll get back to you.</p>
+        </div>
+        <form id="contact-form" class="contact-form">
+          <label>
+            Name
+            <input type="text" name="name" placeholder="Your name" required />
+          </label>
+          <label>
+            Email
+            <input type="email" name="email" placeholder="you@example.com" required />
+          </label>
+          <label>
+            Truck / Project Details
+            <textarea name="message" rows="4" placeholder="e.g. 2024 Ford F-250 Super Duty leveling kit &amp; bumper" required></textarea>
+          </label>
+          <button type="submit" class="btn btn-primary">Send Inquiry</button>
+          <p id="form-status" class="form-status" aria-live="polite"></p>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <span>&copy; <span id="year"></span> Palm Cowboy. All rights reserved.</span>
+      <span>Cowboy Lifestyle &bull; Ford F-Series &amp; Custom Trucks</span>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
